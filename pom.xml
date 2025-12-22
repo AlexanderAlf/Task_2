@@ -54,6 +54,7 @@
             <version>${jackson.version}</version>
         </dependency>
 
+        <!-- Уже есть зависимость для генерации случайных данных -->
         <dependency>
             <groupId>org.apache.commons</groupId>
             <artifactId>commons-lang3</artifactId>

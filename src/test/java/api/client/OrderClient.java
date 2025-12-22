@@ -1,5 +1,6 @@
 package api.client;
 
+import api.constants.ApiEndpoints;
 import api.models.Order;
 import io.qameta.allure.Step;
 import io.restassured.response.Response;
@@ -9,9 +10,9 @@ import static io.restassured.RestAssured.given;
 
 public class OrderClient {
 
-    private static final String ORDER_PATH = "/api/orders";
-    private static final String INGREDIENTS_PATH = "/api/ingredients";
-    private static final String ALL_ORDERS_PATH = "/api/orders/all";
+    private static final String ORDER_PATH = ApiEndpoints.ORDERS_URL;
+    private static final String INGREDIENTS_PATH = ApiEndpoints.INGREDIENTS_URL;
+    private static final String ALL_ORDERS_PATH = ApiEndpoints.ALL_ORDERS_URL;
 
     @Step("Создание заказа")
     public Response create(Order order, String accessToken) {

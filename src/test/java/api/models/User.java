@@ -1,5 +1,7 @@
 package api.models;
 
+import org.apache.commons.lang3.RandomStringUtils;
+
 public class User {
     private String email;
     private String password;
@@ -11,6 +13,14 @@ public class User {
         this.email = email;
         this.password = password;
         this.name = name;
+    }
+
+    public static User generateRandomUser() {
+        return new User(
+                RandomStringUtils.randomAlphabetic(10).toLowerCase() + "@test.ru",
+                "password123",
+                RandomStringUtils.randomAlphabetic(8)
+        );
     }
 
     public String getEmail() { return email; }

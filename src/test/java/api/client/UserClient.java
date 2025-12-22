@@ -1,5 +1,6 @@
 package api.client;
 
+import api.constants.ApiEndpoints;
 import api.models.User;
 import io.qameta.allure.Step;
 import io.restassured.response.Response;
@@ -7,8 +8,8 @@ import static io.restassured.RestAssured.given;
 
 public class UserClient {
 
-    private static final String REGISTER_PATH = "/api/auth/register";
-    private static final String USER_PATH = "/api/auth/user";
+    private static final String REGISTER_PATH = ApiEndpoints.REGISTER_URL;
+    private static final String USER_PATH = ApiEndpoints.USER_URL;
 
     @Step("Создание пользователя")
     public Response create(User user) {
